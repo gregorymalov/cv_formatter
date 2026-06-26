@@ -1,0 +1,8 @@
+anthropic
+docxtpl
+mammoth
+python-docx
+fastapi
+uvicorn[standard]
+python-multipart
+pypdf
